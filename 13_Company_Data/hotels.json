@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-26",
   "count": 12,
   "total_rooms_and_suites": 4950,
   "shared_facilities_ar": [
@@ -17,6 +17,7 @@
     "غرفة ثلاثية (3 أسرّة فردية)",
     "غرفة رباعية (4 أسرّة فردية)"
   ],
+  "google_maps_note_ar": "روابط الخرائط مأخوذة من ملفات النشاط التجاري الموثّقة في حساب جوجل للشركة. الرابط المعتمد للعملاء هو url (مبني على CID)، وهو ثابت ولا يتغير بتعديل الاسم أو العنوان أو تحريك الدبوس؛ url_place_id بديل رسمي بصيغة Maps URLs. لا تحفظ روابط بإحداثيات أو روابط maps.app.goo.gl منسوخة من المتصفح.",
   "hotels": [
     {
       "id": "taj-park",
@@ -41,6 +42,12 @@
         "formatted_ar": "3060، حي جرول، مكة المكرمة 24231-7860",
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
+      },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=14206642011499276887",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Taj%20Park%20Hotel&query_place_id=ChIJawD3kI0bwhURVyqOsqMhKMU",
+        "place_id": "ChIJawD3kI0bwhURVyqOsqMhKMU",
+        "cid": "14206642011499276887"
       },
       "transport_24h_to_haram": true,
       "premium_lobby": null,
@@ -75,6 +82,12 @@
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
       },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=2711312569148378184",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Amjad%20Al%20Deafah%20Hotel&query_place_id=ChIJ-dGBVUwbwhURSAwkn2qEoCU",
+        "place_id": "ChIJ-dGBVUwbwhURSAwkn2qEoCU",
+        "cid": "2711312569148378184"
+      },
       "transport_24h_to_haram": true,
       "premium_lobby": null,
       "restaurant_and_coffee_shop": true,
@@ -104,6 +117,12 @@
         "formatted_ar": "3253، حي العزيزية، مكة المكرمة 24235-9579",
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
+      },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=1870797118514749998",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Sama%20Al%20Deafah%20Hotel&query_place_id=ChIJI03R_I8EwhURLmLlPxFo9hk",
+        "place_id": "ChIJI03R_I8EwhURLmLlPxFo9hk",
+        "cid": "1870797118514749998"
       },
       "transport_24h_to_haram": true,
       "premium_lobby": true,
@@ -137,6 +156,12 @@
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
       },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=16648781868029846745",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Burj%20Al%20Deafah%20Hotel&query_place_id=ChIJeXK9MK8FwhUR2STiYuZaDOc",
+        "place_id": "ChIJeXK9MK8FwhUR2STiYuZaDOc",
+        "cid": "16648781868029846745"
+      },
       "transport_24h_to_haram": null,
       "premium_lobby": true,
       "restaurant_and_coffee_shop": true,
@@ -169,6 +194,12 @@
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
       },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=5664893712621914565",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Wahat%20Al%20Deafah%20Hotel&query_place_id=ChIJkXh_t74EwhURxUksV9G-nU4",
+        "place_id": "ChIJkXh_t74EwhURxUksV9G-nU4",
+        "cid": "5664893712621914565"
+      },
       "transport_24h_to_haram": null,
       "premium_lobby": true,
       "restaurant_and_coffee_shop": true,
@@ -198,6 +229,12 @@
         "formatted_ar": "6985، 4 أجياد السد، حي أجياد، مكة المكرمة 24231-4593",
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
+      },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=8364886995281430469",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Nada%20Al%20Deafah%20Hotel&query_place_id=ChIJYxrnr7kEwhURxccINGcMFnQ",
+        "place_id": "ChIJYxrnr7kEwhURxccINGcMFnQ",
+        "cid": "8364886995281430469"
       },
       "transport_24h_to_haram": null,
       "premium_lobby": true,
@@ -232,6 +269,12 @@
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
       },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=8427379558711940056",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Anwar%20Al%20Deafah%20Hotel&query_place_id=ChIJ33kk1bkEwhUR2NNp-A4R9HQ",
+        "place_id": "ChIJ33kk1bkEwhUR2NNp-A4R9HQ",
+        "cid": "8427379558711940056"
+      },
       "transport_24h_to_haram": null,
       "premium_lobby": null,
       "restaurant_and_coffee_shop": null,
@@ -263,6 +306,12 @@
         "formatted_ar": "3265، شارع 9 جرول، حي جرول، مكة المكرمة 24231-7947",
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
+      },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=6632517371616239418",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Saraya%20Al%20Deafah%20Hotel&query_place_id=ChIJTS5tfZ8bwhUROh_LrWhvC1w",
+        "place_id": "ChIJTS5tfZ8bwhUROh_LrWhvC1w",
+        "cid": "6632517371616239418"
       },
       "transport_24h_to_haram": true,
       "premium_lobby": true,
@@ -297,6 +346,12 @@
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
       },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=9144599795240060230",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Al-Bustan%20Al-Massy%20Hotel&query_place_id=ChIJBYjTtEsbwhURRsVkSBAl6H4",
+        "place_id": "ChIJBYjTtEsbwhURRsVkSBAl6H4",
+        "cid": "9144599795240060230"
+      },
       "transport_24h_to_haram": true,
       "premium_lobby": true,
       "restaurant_and_coffee_shop": true,
@@ -326,6 +381,12 @@
         "formatted_ar": "3095، الطريق الدائري الثاني، حي جرول، مكة المكرمة 24231-8497",
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
+      },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=5200896626889509396",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Diyar%20Al%20Deafah%20Hotel&query_place_id=ChIJZxuRfqwEwhURFMpGN-1LLUg",
+        "place_id": "ChIJZxuRfqwEwhURFMpGN-1LLUg",
+        "cid": "5200896626889509396"
       },
       "transport_24h_to_haram": true,
       "premium_lobby": true,
@@ -357,6 +418,12 @@
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
       },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=8635270957312528504",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Riyadh%20Al%20Deafah%20Hotel&query_place_id=ChIJfTuOx1IbwhUReFDcHS-l1nc",
+        "place_id": "ChIJfTuOx1IbwhUReFDcHS-l1nc",
+        "cid": "8635270957312528504"
+      },
       "transport_24h_to_haram": true,
       "premium_lobby": true,
       "restaurant_and_coffee_shop": true,
@@ -386,6 +453,12 @@
         "formatted_ar": "2833، أم القرى، حي المنصور، مكة المكرمة 24231-7390",
         "city_ar": "مكة المكرمة",
         "city_en": "Makkah"
+      },
+      "google_maps": {
+        "url": "https://maps.google.com/?cid=1461767748681378704",
+        "url_place_id": "https://www.google.com/maps/search/?api=1&query=Zahrat%20Al-Lavender%20Hotel&query_place_id=ChIJSfvztUsbwhURkKtGzAU-SRQ",
+        "place_id": "ChIJSfvztUsbwhURkKtGzAU-SRQ",
+        "cid": "1461767748681378704"
       },
       "transport_24h_to_haram": true,
       "premium_lobby": true,
